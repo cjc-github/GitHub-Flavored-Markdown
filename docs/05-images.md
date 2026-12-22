@@ -27,12 +27,12 @@
 案例：
 
 ```markdown
-<img src="../README.assets/baidu.gif" width="50%" height="50%" alt="baidu" title="悬停展示： 百度一下">
+<img src="assets/baidu.gif" width="50%" height="50%" alt="baidu" title="悬停展示： 百度一下">
 ```
 
 显示效果如下：
 
-> <img src="../README.assets/baidu.gif" width="50%" height="50%" alt="baidu" title="悬停展示： 百度一下">
+> <img src="assets/baidu.gif" width="50%" height="50%" alt="baidu" title="悬停展示： 百度一下">
 
 具体的标签功能可以查看HTML的语法。
 
@@ -88,7 +88,7 @@ GitHub网页端无需安装插件即可渲染受支持的Mermaid代码块。以�
 
 运行截图如下：
 
-![image-20251222155818507](../README.assets/image-20251222155818507.png)
+![image-20251222155818507](assets/image-20251222155818507.png)
 
 第三方编辑器还可能支持其他图表代码块，但不能据此判断GitHub也支持。
 
@@ -450,7 +450,7 @@ endsolid triangle
 建议优先使用仓库内的相对路径，便于分支、Fork和离线阅读：
 
 ```markdown
-![图片说明](../README.assets/example.svg)
+![图片说明](assets/example.svg)
 ```
 
 图片说明应准确描述图片内容，避免使用“图片”“截图”等无信息量文本。

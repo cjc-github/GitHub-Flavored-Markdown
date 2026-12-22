@@ -16,6 +16,7 @@
 - 将支持情况表改为CommonMark、正式GFM、GitHub平台和HTML后备四层模型。
 - 明确GitHub网页端为主要展示目标，并区分平台功能、独立HTML、完整LaTeX和第三方扩展。
 - 移除GitHub Actions工作流、Dependabot配置和外部链接巡检配置，检查改为本地运行。
+- 精简目录结构：文档、资源和实体分页统一放入`docs/`，脚本与数据放入`scripts/`，社区文档移入`.github/`，根目录仅保留入口文档、版本和许可文件。
 
 ### 修复
 

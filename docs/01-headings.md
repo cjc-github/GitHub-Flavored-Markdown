@@ -50,7 +50,7 @@ Markdown语法支持的标题有以下几种格式：
 
 运行截图如下：
 
-![image-20251221121446147](../README.assets/image-20251221121446147.png)
+![image-20251221121446147](assets/image-20251221121446147.png)
 
 <br/>
 
@@ -99,7 +99,7 @@ ATX标题的 `#` 后至少需要一个空格，最多支持六个 `#`。标题�
 
 运行截图如下：
 
-![image-20251221121507849](../README.assets/image-20251221121507849.png)
+![image-20251221121507849](assets/image-20251221121507849.png)
 
 <br/>
 
@@ -242,11 +242,11 @@ LaTeX中存在多种章节标签来定义文档的结构，常见的命令有`\c
 
 > 搜索 `Markdown All in One` 图片：
 >
-> ![image-20251221123718227](../README.assets/image-20251221123718227.png)
+> ![image-20251221123718227](assets/image-20251221123718227.png)
 >
 > 输入 `Create Table of Contents` 生成目录图片：
 >
-> ![image-20251221123741190](../README.assets/image-20251221123741190.png)
+> ![image-20251221123741190](assets/image-20251221123741190.png)
 
 ### 1.2.2 HTML标签实现方式
 

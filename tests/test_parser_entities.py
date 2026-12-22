@@ -1,6 +1,6 @@
 import unittest
 
-from material.parser_entities import build_outputs, escape_table_cell, group_name
+from scripts.parser_entities import build_outputs, escape_table_cell, group_name
 
 
 class EntityGeneratorTests(unittest.TestCase):

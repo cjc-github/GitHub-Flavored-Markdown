@@ -34,5 +34,5 @@
 修改`entities.json`后运行以下命令重新生成：
 
 ```powershell
-python material/parser_entities.py
+python scripts/parser_entities.py
 ```

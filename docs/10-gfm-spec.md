@@ -85,7 +85,7 @@ HTML实体也可以表示特殊字符，常见形式包括命名实体、十进�
 ```markdown
 ![图片说明][logo]
 
-[logo]: ./README.assets/image-20251221121446147.png "示例图片"
+[logo]: ./assets/image-20251221121446147.png "示例图片"
 ```
 
 ## 10.5 原始HTML与安全过滤

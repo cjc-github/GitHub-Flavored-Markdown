@@ -29,7 +29,7 @@ GitHub的Markdown语法支持添加emoji表情，输入不同的符号码（两�
 
 具体每一个表情的符号码，可以查询 GitHub 的官方网页<http://www.emoji-cheat-sheet.com>。
 
-如果访问较慢，也可以查看本仓库整理的[emoji](../material/emoji.md)。
+如果访问较慢，也可以查看本仓库整理的[emoji](emoji.md)。
 
 <br/>
 
@@ -41,7 +41,7 @@ GitHub的Markdown语法支持添加HTML支持的字符引用
 
 来源：[参考网址](https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references)
 
-如果访问较慢，也可以查看本仓库整理的[entities](../material/entities.md)。
+如果访问较慢，也可以查看本仓库整理的[entities](entities.md)。
 
 <br/>
 
@@ -447,12 +447,12 @@ Star History可以查询 GitHub 仓库的Star数量变化。旧版匿名SVG接�
 仓库内静态图案例：
 
 ```markdown
-[![Star History静态示例图](../material/star-history-example.svg)](https://www.star-history.com/)
+[![Star History静态示例图](assets/star-history-example.svg)](https://www.star-history.com/)
 ```
 
 显示效果如下：
 
-[![Star History静态示例图](../material/star-history-example.svg)](https://www.star-history.com/)
+[![Star History静态示例图](assets/star-history-example.svg)](https://www.star-history.com/)
 
 本仓库中的图片是用于验证GitHub显示效果的静态示例，不代表实时Star数据。实际项目应从图表服务导出最新SVG或PNG并替换该文件；不要直接复制已经失效的旧匿名API地址。
 
@@ -574,7 +574,7 @@ https://github.com/user-attachments/assets/3297aadd-456a-47ce-b21f-1edbecd8cfbc
 
 操作步骤的动画:
 
-![操作动画](../material/save_mp4.gif)
+![操作动画](assets/save_mp4.gif)
 
 <br/>
 
@@ -588,7 +588,7 @@ https://github.com/user-attachments/assets/3297aadd-456a-47ce-b21f-1edbecd8cfbc
 
 ```markdown
 <video controls width="600">
-  <source src="../material/test.mp4" type="video/mp4">
+  <source src="assets/test.mp4" type="video/mp4">
   您的浏览器不支持HTML5 video标签。
 </video>
 ```
@@ -611,16 +611,16 @@ GitHub可以在部分评论和Discussion上下文中接收受支持的音频附�
 案例：
 
 ```markdown
-[test.mp3](../material/test.mp3)
+[test.mp3](assets/test.mp3)
 ```
 
 显示效果如下：
 
-[test.mp3](../material/test.mp3)
+[test.mp3](assets/test.mp3)
 
 操作步骤的动画:
 
-![操作动画](../material/save_mp3.gif)
+![操作动画](assets/save_mp3.gif)
 
 <br/>
 
@@ -634,7 +634,7 @@ GitHub可以在部分评论和Discussion上下文中接收受支持的音频附�
 
 ```markdown
 <audio controls>
-  <source src="../material/test.mp3" type="audio/mpeg">
+  <source src="assets/test.mp3" type="audio/mpeg">
   您的浏览器不支持HTML5 audio标签。
 </audio>
 ```

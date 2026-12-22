@@ -64,12 +64,12 @@ GitHub数学公式渲染器不会加载`hyperref`，在GitHub文档正文中应�
 文件链接与普通网址链接语法相同，可以使用相对路径指向仓库内文件。
 
 ```markdown
-[下载示例音频](../material/test.mp3 "test.mp3")
+[下载示例音频](assets/test.mp3 "test.mp3")
 ```
 
 显示效果如下：
 
-> [下载示例音频](../material/test.mp3 "test.mp3")
+> [下载示例音频](assets/test.mp3 "test.mp3")
 
 相对路径会相对于当前Markdown文件解析，因此移动文档后需要同步调整路径。
 
@@ -78,7 +78,7 @@ GitHub数学公式渲染器不会加载`hyperref`，在GitHub文档正文中应�
 HTML同样使用`<a>`标签。独立网页可以添加`download`属性，但GitHub可能过滤或忽略该属性。
 
 ```html
-<a href="../material/test.mp3">下载示例音频</a>
+<a href="assets/test.mp3">下载示例音频</a>
 ```
 
 ### 4.2.3 LaTeX实现方式
@@ -100,22 +100,22 @@ HTML同样使用`<a>`标签。独立网页可以添加`download`属性，但GitH
 Markdown使用`![替代文本](图片URL "title")`插入图片。
 
 ```markdown
-![百度示例图片](../README.assets/baidu.gif "悬停显示：百度一下")
+![百度示例图片](assets/baidu.gif "悬停显示：百度一下")
 ```
 
 显示效果如下：
 
-> ![百度示例图片](../README.assets/baidu.gif "悬停显示：百度一下")
+> ![百度示例图片](assets/baidu.gif "悬停显示：百度一下")
 
 使用普通链接包裹图片语法，可以创建可点击图片。
 
 ```markdown
-[![百度示例图片](../README.assets/baidu.gif)](https://www.baidu.com)
+[![百度示例图片](assets/baidu.gif)](https://www.baidu.com)
 ```
 
 显示效果如下：
 
-> [![百度示例图片](../README.assets/baidu.gif)](https://www.baidu.com)
+> [![百度示例图片](assets/baidu.gif)](https://www.baidu.com)
 
 ### 4.3.2 HTML实现方式
 
@@ -123,7 +123,7 @@ HTML使用`<img>`插入图片，使用`<a>`包裹图片创建链接。
 
 ```html
 <a href="https://www.baidu.com">
-  <img src="../README.assets/baidu.gif" alt="百度示例图片" width="120">
+  <img src="assets/baidu.gif" alt="百度示例图片" width="120">
 </a>
 ```
 

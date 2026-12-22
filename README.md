@@ -88,8 +88,8 @@
 	- [10.4 引用式链接](docs/10-gfm-spec.md#104-引用式链接)
 	- [10.5 原始HTML与安全过滤](docs/10-gfm-spec.md#105-原始html与安全过滤)
 	- [10.6 禁止的原始HTML标签](docs/10-gfm-spec.md#106-禁止的原始html标签)
-- [Emoji参考](material/emoji.md)
-- [HTML实体参考](material/entities.md)
+- [Emoji参考](docs/emoji.md)
+- [HTML实体参考](docs/entities.md)
 
 ## 官方资源
 
@@ -100,20 +100,20 @@
 ## 本地验证
 
 ```powershell
-python material/parser_entities.py --check
+python scripts/parser_entities.py --check
 python scripts/check_local_links.py
 python -m unittest discover -s tests -v
-npx --yes markdownlint-cli2@0.18.1 README.md CONTRIBUTING.md "docs/*.md" "material/**/*.md"
+npx --yes markdownlint-cli2@0.18.1 README.md .github/CONTRIBUTING.md "docs/**/*.md"
 ```
 
 ## 参与维护
 
-提交修改前请阅读[贡献指南](CONTRIBUTING.md)。项目协作约定和维护信息见：
+提交修改前请阅读[贡献指南](.github/CONTRIBUTING.md)。项目协作约定和维护信息见：
 
-- [行为准则](CODE_OF_CONDUCT.md)
-- [安全策略](SECURITY.md)
-- [支持说明](SUPPORT.md)
-- [更新日志](CHANGELOG.md)
+- [行为准则](.github/CODE_OF_CONDUCT.md)
+- [安全策略](.github/SECURITY.md)
+- [支持说明](.github/SUPPORT.md)
+- [更新日志](docs/CHANGELOG.md)
 - [当前版本](VERSION)
 
 本项目采用MIT许可证，详见[LICENSE](LICENSE)。

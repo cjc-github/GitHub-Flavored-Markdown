@@ -6,9 +6,10 @@ from typing import Any, Dict, Mapping
 
 
 BASE_DIR = Path(__file__).resolve().parent
+ROOT_DIR = BASE_DIR.parent
 DEFAULT_INPUT = BASE_DIR / "entities.json"
-DEFAULT_OUTPUT = BASE_DIR / "entities.md"
-DEFAULT_DIRECTORY = BASE_DIR / "entities"
+DEFAULT_OUTPUT = ROOT_DIR / "docs" / "entities.md"
+DEFAULT_DIRECTORY = ROOT_DIR / "docs" / "entities"
 
 
 def group_name(entity: str) -> str:
@@ -61,7 +62,7 @@ def render_index(groups: Mapping[str, Mapping[str, Any]]) -> str:
             "修改`entities.json`后运行以下命令重新生成：",
             "",
             "```powershell",
-            "python material/parser_entities.py",
+            "python scripts/parser_entities.py",
             "```",
         )
     )

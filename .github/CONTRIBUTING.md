@@ -19,16 +19,16 @@
 仓库根目录下运行：
 
 ```powershell
-python material/parser_entities.py --check
+python scripts/parser_entities.py --check
 python scripts/check_local_links.py
 python -m unittest discover -s tests -v
-npx --yes markdownlint-cli2@0.18.1 README.md CONTRIBUTING.md "docs/*.md" "material/**/*.md"
+npx --yes markdownlint-cli2@0.18.1 README.md .github/CONTRIBUTING.md "docs/**/*.md"
 ```
 
-如果修改了`material/entities.json`，重新生成实体文档：
+如果修改了`scripts/entities.json`，重新生成实体文档：
 
 ```powershell
-python material/parser_entities.py
+python scripts/parser_entities.py
 ```
 
 ## 提交建议
@@ -40,4 +40,4 @@ python material/parser_entities.py
 
 ## 版本规则
 
-项目采用`YYYY.MM.PATCH`格式的日期版本号，当前版本记录在`VERSION`。影响内容分类或目录结构的修改应同步更新`CHANGELOG.md`。
+项目采用`YYYY.MM.PATCH`格式的日期版本号，当前版本记录在`VERSION`。影响内容分类或目录结构的修改应同步更新`docs/CHANGELOG.md`。
