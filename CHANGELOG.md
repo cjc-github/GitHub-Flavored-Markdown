@@ -7,7 +7,6 @@
 ### 新增
 
 - 未定义引用式链接和非法本地路径检查。
-- actionlint工作流语法验证和Dependabot配置。
 - HTML实体索引及26个字母分页。
 - 为标题、目录、文本格式、列表、链接、图片、表格和数学功能补齐Markdown/GFM、HTML与LaTeX实现或替代说明。
 
@@ -15,8 +14,8 @@
 
 - 扩大Markdown结构检查范围，并覆盖全部维护文档和实体分页。
 - 将支持情况表改为CommonMark、正式GFM、GitHub平台和HTML后备四层模型。
-- 固定GitHub Actions依赖到具体提交SHA。
 - 明确GitHub网页端为主要展示目标，并区分平台功能、独立HTML、完整LaTeX和第三方扩展。
+- 移除GitHub Actions工作流、Dependabot配置和外部链接巡检配置，检查改为本地运行。
 
 ### 修复
 
@@ -24,7 +23,7 @@
 - 恢复图片章节和GitHub组件章节在首次拆分时错位的内容。
 - 修正`[TOC]`、`flow`、`diff`、徽章以及HTML音视频示例的GitHub兼容性说明。
 - 移除失效的Star History匿名动态图地址，改用页面链接和可直接显示的仓库内静态SVG方案。
-- 修复本地链接检查测试在Windows和Linux上结果不一致的问题，并关闭无模块项目的Go依赖缓存。
+- 修复本地链接检查测试在Windows和Linux上结果不一致的问题。
 
 ## [2026.07.0] - 2026-07-29
 
