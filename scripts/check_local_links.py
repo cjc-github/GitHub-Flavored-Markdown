@@ -44,8 +44,9 @@ def content_without_fences(text: str) -> Iterable[Tuple[int, str]]:
 
 
 def github_slug(text: str) -> str:
+    text = re.sub(r"`+([^`]*)`+", lambda match: match.group(1).replace("<", "").replace(">", ""), text)
     text = HTML_TAG.sub("", text)
-    text = text.replace("`", "").replace("*", "").replace("_", "")
+    text = text.replace("*", "").replace("_", "")
     text = text.strip().lower()
     text = re.sub(r"[^\w\- ]", "", text, flags=re.UNICODE)
     return re.sub(r"\s+", "-", text)

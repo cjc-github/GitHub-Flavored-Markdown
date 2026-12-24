@@ -16,6 +16,9 @@ class LinkCheckerTests(unittest.TestCase):
     def test_github_slug_removes_formatting_and_punctuation(self):
         self.assertEqual("github平台的alerts", github_slug("GitHub平台的`Alerts`！"))
 
+    def test_github_slug_preserves_letters_in_code_span_tags(self):
+        self.assertEqual("95-kbd-快捷键标签", github_slug("9.5 `<kbd>` 快捷键标签"))
+
     def test_document_anchors_number_duplicate_headings(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "README.md"
