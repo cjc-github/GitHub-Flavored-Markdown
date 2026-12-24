@@ -145,7 +145,7 @@ LaTeX中存在多种章节标签来定义文档的结构，常见的命令有`\c
 \end{document}
 ```
 
-注意：在GFM中不支持这种实现方式。
+注意：GitHub 数学公式和普通 GFM 文档都不支持这些 LaTeX 正文命令。
 
 > **GitHub 标题锚点规则**：
 > - 英文字母通常转为小写
@@ -158,6 +158,8 @@ LaTeX中存在多种章节标签来定义文档的结构，常见的命令有`\c
 <br/>
 
 ## 1.2 目录生成
+
+GitHub 会在渲染后的 Markdown 文件页面提供 Outline（大纲）菜单，根据标题自动生成目录；下面介绍的是在源文件中维护目录或生成目录的方法。
 
 ### 1.2.1 Markdown语法实现方式
 
@@ -215,7 +217,7 @@ LaTeX中存在多种章节标签来定义文档的结构，常见的命令有`\c
 
 #### 方法三：使用插件制作目录
 
-以VS Code为例，`Markdown All in One`​ 是 VS Code 中功能强大的 Markdown 增强插件，提供了自动生成和更新目录的功能。
+以VS Code为例，`Markdown All in One` 是 VS Code 中功能强大的 Markdown 增强插件，提供了自动生成和更新目录的功能。
 
 <br/>
 
@@ -250,7 +252,7 @@ LaTeX中存在多种章节标签来定义文档的结构，常见的命令有`\c
 
 ### 1.2.2 HTML标签实现方式
 
-HTML可以使用导航列表和显式`id`属性制作目录。与GitHub自动生成的标题锚点相比，显式`id`更容易保持长期稳定。
+HTML 可以使用导航列表和自定义锚点制作目录。GitHub 官方文档推荐使用 `<a name="..."></a>` 定义自定义锚点；独立 HTML 页面也可以使用 `id` 属性。
 
 ```html
 <nav aria-label="文档目录">
@@ -260,11 +262,13 @@ HTML可以使用导航列表和显式`id`属性制作目录。与GitHub自动生
   </ul>
 </nav>
 
-<h2 id="overview">概述</h2>
-<h2 id="usage">使用方法</h2>
+<a name="overview"></a>
+<h2>概述</h2>
+<a name="usage"></a>
+<h2>使用方法</h2>
 ```
 
-GitHub会过滤部分HTML属性；在GitHub文档中通常仍建议使用Markdown标题和锚点链接。
+GitHub 会过滤部分 HTML 属性并处理自定义锚点；在 GitHub 文档中通常仍建议优先使用 Markdown 标题和自动锚点链接。
 
 ### 1.2.3 LaTeX实现方式
 

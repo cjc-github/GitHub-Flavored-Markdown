@@ -27,7 +27,7 @@ GitHub的Markdown语法支持添加emoji表情，输入不同的符号码（两�
 
 比如 `:blush:`，可以显示 :blush:。
 
-具体每一个表情的符号码，可以查询 GitHub 的官方网页<http://www.emoji-cheat-sheet.com>。
+具体每一个表情的符号码，可以查询 GitHub 官方文档引用的 Emoji 列表：<https://github.com/ikatyang/emoji-cheat-sheet>。
 
 如果访问较慢，也可以查看本仓库整理的[emoji](emoji.md)。
 
@@ -47,7 +47,7 @@ GitHub的Markdown语法支持添加HTML支持的字符引用
 
 ### 8.1.3 特殊符号
 
-Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号的网址上复制接口。
+Markdown 还支持其他特殊符号，可以在一些提供特殊符号的网址上复制后使用。
 
 比如 `❿` 显示为❿。
 
@@ -63,7 +63,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 
 可以通过以下方式插入`diff`代码块：
 1. 使用三个反引号（```）开始一个代码块，然后在反引号后面写上“diff”
-2. 按统一差异格式编写内容：以`+`开头表示新增，以`-`开头表示删除，`@@ ... @@`表示变更区段，其余行为上下文。
+2. 按统一差异格式编写内容：以`+`开头表示新增，以`-`开头表示删除，`@@ ... @@`表示变更区段，其余行是上下文。
 
 具体颜色由GitHub主题和语法高亮器决定，不应依赖固定色值。`!`和`#`不是统一差异格式中表示“修改”或“删除”的通用行前缀。
 
@@ -73,7 +73,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 
 ````markdown
 ```diff
-@@ -1,5 +1,5 @@
+@@ -1,3 +1,3 @@
 -夜静春山空。
 +人闲桂花落。
  月出惊山鸟，
@@ -84,7 +84,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 显示效果如下：
 
 > ```diff
-> @@ -1,5 +1,5 @@
+> @@ -1,3 +1,3 @@
 > -夜静春山空。
 > +人闲桂花落。
 >  月出惊山鸟，
@@ -109,7 +109,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 # 基础徽章
 ![Static Badge](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github)
 
-# 为徽章添加 img.shield.io 链接
+# 为徽章添加 img.shields.io 链接
 [![Static Badge](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github)](https://img.shields.io)
 
 ```
@@ -121,7 +121,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 > ![Static Badge](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github)
 >
 >
-> 为徽章添加 img.shield.io 链接
+> 为徽章添加 img.shields.io 链接
 >
 > [![Static Badge](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge&logo=github)](https://img.shields.io)
 
@@ -129,19 +129,19 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 
 常见的徽章使用场景包括：
 
-+ 构建与集成状态（CI/CD)，例如 `BUILD: PASSING`， `CI: passing`
++ 构建与集成状态（CI/CD），例如 `BUILD: PASSING`，`CI: passing`
 + 测试覆盖率与质量
-+ 版本与发布信息，例如React版本，python版本，License版本， release版本等
-+ 下载量与流行度，例如star数量，issue数量（开放的数量，关闭的数量），fork数量，贡献者的数量，下载数量等
-+ 兼容性信息，支持ubuntu啥的
-+ 文档与聊天渠道，例如docs，微信群，知乎，微博，新浪，gitlab等
-+ 其他用途，例如demo，sponsor(赞赏)等
++ 版本与发布信息，例如 React 版本、Python 版本、License 版本、Release 版本等
++ 下载量与流行度，例如 star 数量，issue 数量（开放的数量，关闭的数量），fork 数量，贡献者的数量，下载数量等
++ 兼容性信息，例如支持 Ubuntu 等系统或平台
++ 文档与聊天渠道，例如文档、微信群、知乎、微博、新浪、GitLab 等
++ 其他用途，例如 demo、sponsor（赞赏）等
 
 <br/>
 
 ### 8.3.1 构建与集成状态
 
-在 `shield.io` 网址中,
+在 `shields.io` 网址中,
 + 点击 `Badges` -> `Static Badge`，在这个列表中可以看到对应的 GitHub 仓库数据徽章制作方式
 
 <br/>
@@ -149,7 +149,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 语法：
 
 + `badgeContent (必选)` : 一般由左侧的标签和右侧的消息组成, 标签，消息，颜色中间用破折号分割: label-message-color。
-+ `style (可选)` : 可选，---，flat（扁平）, flat-square（扁平方形）, plastic（塑料质感）, for-the-badge（徽章专用样式）, social（社交风格）。
++ `style (可选)` : 可选，flat（扁平）, flat-square（扁平方形）, plastic（塑料质感）, for-the-badge（徽章专用样式）, social（社交风格）。
 + `logo (可选)` : 图标标识符（slug）来自 simple-icons。您可以通过点击 simple-icons 网站上的图标标题来复制其标识符，也可在 simple-icons 代码库的 slugs.md 文件中找到。来源于 <https://simpleicons.org/>。
 + `logoColor (可选)` : 该颜色适用于Logo（支持十六进制、RGB、RGBA、HSL、HSLA格式及CSS命名颜色）。此功能适用于simple-icons图标库的Logo，不适用于自定义Logo。
 + `logoSize (可选)` : 通过设置 auto来使图标自适应调整大小。这对一些较宽的Logo（如AMD和AMG）非常有用。此功能适用于 `simple-icons` 的Logo，不适用于自定义Logo。
@@ -180,7 +180,7 @@ Markdown还支持其他的特殊符号，这个可以在一些提供特殊符号
 
 ### 8.3.2 测试覆盖率与质量
 
-在 `shield.io` 网址中,
+在 `shields.io` 网址中,
 + 点击 `Badges` -> `Static Badge`，在这个列表中可以看到对应的 GitHub 仓库数据徽章制作方式
 
 案例：
@@ -204,7 +204,7 @@ github-repo-blue?logo=github
 
 ### 8.3.3 版本与发布信息
 
-在 `shield.io` 网址中,
+在 `shields.io` 网址中,
 + 点击 `Badges` -> `License`，在这个列表中可以看到对应的 GitHub 仓库数据徽章制作方式
 + 点击 `Badges` -> `Funding` -> `GitHub Sponsors`，在这个页面可以看到对应的 GitHub 仓库贡献者数量徽章制作方法
 
@@ -244,7 +244,7 @@ github-repo-blue?logo=github
 
 ### 8.3.4 GitHub 仓库数据
 
-在 `shield.io` 网址中，点击 `Badges` -> `Social`，在这个列表中可以看到对应的 GitHub 仓库数据徽章制作方式
+在 `shields.io` 网址中，点击 `Badges` -> `Social`，在这个列表中可以看到对应的 GitHub 仓库数据徽章制作方式
 
 以 <https://github.com/cjc-github/GitHub-Flavored-Markdown> 为例，各个参数为：
 
@@ -393,7 +393,7 @@ github-repo-blue?logo=github
 # hugging face徽章
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Collection-orange?logo=huggingface)](https://huggingface.co/collections/microsoft/vibevoice-68a2ef24a875c44be47b034f)
 
-# teachnical report徽章
+# technical report徽章
 [![Technical Report](https://img.shields.io/badge/Technical-Report-red?logo=adobeacrobatreader)](https://arxiv.org/pdf/2508.19205)
 
 # status new徽章
@@ -458,12 +458,12 @@ Star History可以查询 GitHub 仓库的Star数量变化。旧版匿名SVG接�
 
 <br/>
 
-### 8.4.2 contribution贡献图
+### 8.4.2 contribution 贡献图
 
-GitHub 仓库的contribution贡献可以已有的网站：https://contrib.rocks/
+GitHub 仓库的 contribution 贡献可以使用已有网站：https://contrib.rocks/
 
 使用方法：
-在上述网址中，输入需要显示 `user/repo` 的github仓库地址，然后复制生成的链接即可。
+在上述网址中，输入需要显示 `user/repo` 的 GitHub 仓库地址，然后复制生成的链接即可。
 
 <br/>
 
@@ -495,7 +495,7 @@ Thanks to all contributors:
 >   <img src="https://contrib.rocks/image?repo=cjc-github/GitHub-Flavored-Markdown" alt="项目贡献者头像拼图" />
 > </a>
 
-注意：这个贡献图会自动跳转到 GitHub 仓库的 `/graphs/contributors` 路径
+注意：示例中用 `<a>` 包裹图片，点击图片会跳转到 GitHub 仓库的 `/graphs/contributors` 路径；图片本身不会自动跳转。
 
 <br/>
 

@@ -14,7 +14,7 @@
 + 图片链接：具体实现详见4.3节
 + HTML标签：使用`<img>`标签
 
-使用图片链接的方法是目前还没有办法指定图片的高度和宽度，因此，如果需要指定图片宽度和高度的话，可以使用`<img>`标签。
+Markdown 图片语法本身不支持指定宽度和高度；需要控制图片尺寸时，可以使用 HTML 的 `<img>` 标签（宽高属性是否生效以目标平台为准）。
 
 ### 5.1.1 图片链接
 
@@ -35,6 +35,15 @@
 > <img src="assets/baidu.gif" width="50%" height="50%" alt="baidu" title="悬停展示： 百度一下">
 
 具体的标签功能可以查看HTML的语法。
+
+GitHub 还支持 HTML 的 `<picture>` 元素，可以按条件提供多个图片来源：
+
+```html
+<picture>
+  <source srcset="assets/example.svg" type="image/svg+xml">
+  <img src="assets/baidu.gif" alt="示例图片">
+</picture>
+```
 
 <br/>
 
@@ -67,7 +76,7 @@ Mermaid 是文本化图表语言。GitHub 可以识别带有 `mermaid` 语言标
 支持的图表类型
 
 - **流程图** (Flowchart) - 展示流程和决策路径
-- **时序图** ( Sequence Diagram) - 显示对象间交互的时间顺序
+- **时序图** (Sequence Diagram) - 显示对象间交互的时间顺序
 - **甘特图** (Gantt Chart) - 项目管理和时间规划
 - **饼图** (Pie Chart) - 数据占比可视化
 - **类图** (Class Diagram) - 面向对象系统结构
@@ -84,7 +93,7 @@ GitHub网页端无需安装插件即可渲染受支持的Mermaid代码块。以�
 1. 打开VS Code
 2. 进入扩展市场（快捷键：Ctrl+Shift+X）
 3. 在搜索栏中输入 `Mermaid`，推荐安装插件`Markdown Preview Mermaid Support`，然后点击安装
-4. 重新启动VS Code, 在Markdown文件，点击预览即可出现对应的图表
+4. 重新启动 VS Code，在 Markdown 文件中点击预览，即可出现对应的图表
 
 运行截图如下：
 
